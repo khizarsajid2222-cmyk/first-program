@@ -6,8 +6,8 @@ price = 23.5
 print ( age )
 print (price)
 print (name)
-age2 = age 
-print(age2)
+age3 = age 
+print(age3)
 a=56
 b=3
 sum=(a+b)
