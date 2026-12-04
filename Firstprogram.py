@@ -1,0 +1,1 @@
+ hay this is mark a = hellow /n print ( a ) cutcutcutcut

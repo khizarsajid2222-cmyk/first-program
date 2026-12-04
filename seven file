@@ -1,0 +1,10 @@
+f=open("fifth file .py","r")
+data=f.read()
+print(data)
+f.close
+
+with open("fifth file .py","r") as f:
+    data=f.read()
+    print(data)
+
+    # delter ka leya os.remove ('fdfsfsdfsdf')
